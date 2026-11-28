@@ -186,10 +186,13 @@
   "https://www.wowhead.com/news=383988/players-can-once-again-use-night-watchmans-torch-while-mounted-in-wow-forever",
   "https://www.wowhead.com/news=383812/dawn-waker-secret-brings-players-to-a-cataclysm-boss-cameo-in-wow-forever",
   "https://www.wowhead.com/news=383979/take-advantage-of-profession-cooldowns-for-goldmaking-in-wow-forever",
-  "https://www.wowhead.com/news=383999/alterac-valley-reputation-increased-again-in-wow-forever"
+  "https://www.wowhead.com/news=383999/alterac-valley-reputation-increased-again-in-wow-forever",
+  "https://www.wowhead.com/news=383989/dire-maul-tribute-chest-rewards-reduced-when-resetting-bosses-in-wow-forever"
  ],
  "first_seen": {},
  "day": "2026-11-28",
- "posted_today": 0,
- "slots_used": []
+ "posted_today": 1,
+ "slots_used": [
+  9
+ ]
 }
