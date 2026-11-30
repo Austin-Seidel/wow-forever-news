@@ -187,10 +187,16 @@
   "https://www.wowhead.com/news=383812/dawn-waker-secret-brings-players-to-a-cataclysm-boss-cameo-in-wow-forever",
   "https://www.wowhead.com/news=383979/take-advantage-of-profession-cooldowns-for-goldmaking-in-wow-forever",
   "https://www.wowhead.com/news=383999/alterac-valley-reputation-increased-again-in-wow-forever",
-  "https://www.wowhead.com/news=383989/dire-maul-tribute-chest-rewards-reduced-when-resetting-bosses-in-wow-forever"
+  "https://www.wowhead.com/news=383989/dire-maul-tribute-chest-rewards-reduced-when-resetting-bosses-in-wow-forever",
+  "https://www.wowhead.com/news=384019/wow-forever-ptr-added-to-battle-net-launcher"
  ],
- "first_seen": {},
- "day": "2026-11-29",
- "posted_today": 0,
- "slots_used": []
+ "first_seen": {
+  "https://www.wowhead.com/news=384014/bugged-reagent-economy-legacy-talent-stops-working-after-death-in-wow-forever": "2026-11-30T14:56:39.939430-08:00",
+  "https://www.wowhead.com/news=384025/wow-forever-nominated-for-players-voice-award-for-the-game-awards": "2026-11-30T14:56:39.939430-08:00"
+ },
+ "day": "2026-11-30",
+ "posted_today": 1,
+ "slots_used": [
+  9
+ ]
 }
