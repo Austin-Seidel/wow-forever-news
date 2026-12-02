@@ -191,18 +191,15 @@
   "https://www.wowhead.com/news=384019/wow-forever-ptr-added-to-battle-net-launcher",
   "https://www.wowhead.com/news=384014/bugged-reagent-economy-legacy-talent-stops-working-after-death-in-wow-forever",
   "https://blizzardwatch.com/2026/12/01/a-long-world-of-warcraft-maintenance-for-the-launch-of-midnight-patch-12-1-7/",
-  "https://www.wowhead.com/news=384039/more-health-from-stamina-and-more-powerful-food-wow-forever-hotfixes-for"
+  "https://www.wowhead.com/news=384039/more-health-from-stamina-and-more-powerful-food-wow-forever-hotfixes-for",
+  "https://www.wowhead.com/news=384025/wow-forever-nominated-for-players-voice-award-for-the-game-awards"
  ],
  "first_seen": {
-  "https://www.wowhead.com/news=384025/wow-forever-nominated-for-players-voice-award-for-the-game-awards": "2026-11-30T14:56:39.939430-08:00",
   "https://www.wowhead.com/news=384011/all-known-biomes-in-wow-forever-where-to-find-them-how-to-gear-for-them": "2026-12-02T01:31:03.618917-08:00",
   "https://www.wowhead.com/news=384030/same-weekly-max-level-gold-quest-as-last-week-in-wow-forever": "2026-12-02T01:31:03.618917-08:00",
   "https://www.wowhead.com/news=384036/no-onyxia-changes-and-possible-rep-locked-bosses-blizzard-releases-raid-teaser": "2026-12-02T01:31:03.618917-08:00"
  },
- "day": "2026-12-01",
- "posted_today": 2,
- "slots_used": [
-  9,
-  14
- ]
+ "day": "2026-12-02",
+ "posted_today": 0,
+ "slots_used": []
 }
