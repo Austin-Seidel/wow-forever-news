@@ -195,13 +195,18 @@
   "https://www.wowhead.com/news=384025/wow-forever-nominated-for-players-voice-award-for-the-game-awards",
   "https://www.wowhead.com/news=384011/all-known-biomes-in-wow-forever-where-to-find-them-how-to-gear-for-them",
   "https://www.wowhead.com/news=384030/same-weekly-max-level-gold-quest-as-last-week-in-wow-forever",
-  "https://www.wowhead.com/news=384036/no-onyxia-changes-and-possible-rep-locked-bosses-blizzard-releases-raid-teaser"
+  "https://www.wowhead.com/news=384036/no-onyxia-changes-and-possible-rep-locked-bosses-blizzard-releases-raid-teaser",
+  "https://blizzardwatch.com/2026/12/03/the-first-three-world-of-warcraft-forever-raids-launch-on-december-9-heres-where-to-find-the-entrances/"
  ],
  "first_seen": {
   "https://www.wowhead.com/news=383976/earn-azeroth-commerce-durotar-supply-reputation-faster-in-wow-forever": "2026-12-03T03:59:46.864536-08:00",
-  "https://blizzardwatch.com/2026/12/02/twitch-drops-blizzard/": "2026-12-03T03:59:46.864536-08:00"
+  "https://blizzardwatch.com/2026/12/02/twitch-drops-blizzard/": "2026-12-03T03:59:46.864536-08:00",
+  "https://www.wowhead.com/news=384055/break-into-alcaz-prison-new-dungeon-in-wow-forever": "2026-12-03T10:00:48.023828-08:00",
+  "https://www.wowhead.com/news=384064/wow-forever-podcast-episode-9-get-ready-for-raiding": "2026-12-03T10:00:48.023828-08:00"
  },
  "day": "2026-12-03",
- "posted_today": 0,
- "slots_used": []
+ "posted_today": 1,
+ "slots_used": [
+  9
+ ]
 }
