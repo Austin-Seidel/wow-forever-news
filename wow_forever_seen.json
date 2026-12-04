@@ -196,17 +196,25 @@
   "https://www.wowhead.com/news=384011/all-known-biomes-in-wow-forever-where-to-find-them-how-to-gear-for-them",
   "https://www.wowhead.com/news=384030/same-weekly-max-level-gold-quest-as-last-week-in-wow-forever",
   "https://www.wowhead.com/news=384036/no-onyxia-changes-and-possible-rep-locked-bosses-blizzard-releases-raid-teaser",
-  "https://blizzardwatch.com/2026/12/03/the-first-three-world-of-warcraft-forever-raids-launch-on-december-9-heres-where-to-find-the-entrances/"
+  "https://blizzardwatch.com/2026/12/03/the-first-three-world-of-warcraft-forever-raids-launch-on-december-9-heres-where-to-find-the-entrances/",
+  "https://www.wowhead.com/news=383976/earn-azeroth-commerce-durotar-supply-reputation-faster-in-wow-forever",
+  "https://blizzardwatch.com/2026/12/02/twitch-drops-blizzard/",
+  "https://www.wowhead.com/news=384092/tier-set-bonuses-updated-for-wow-forevers-first-raid-tier",
+  "https://www.wowhead.com/news=384091/eye-for-an-eye-talent-fix-wow-forever-hotfixes-for-december-3rd"
  ],
  "first_seen": {
-  "https://www.wowhead.com/news=383976/earn-azeroth-commerce-durotar-supply-reputation-faster-in-wow-forever": "2026-12-03T03:59:46.864536-08:00",
-  "https://blizzardwatch.com/2026/12/02/twitch-drops-blizzard/": "2026-12-03T03:59:46.864536-08:00",
   "https://www.wowhead.com/news=384055/break-into-alcaz-prison-new-dungeon-in-wow-forever": "2026-12-03T10:00:48.023828-08:00",
-  "https://www.wowhead.com/news=384064/wow-forever-podcast-episode-9-get-ready-for-raiding": "2026-12-03T10:00:48.023828-08:00"
+  "https://www.wowhead.com/news=384064/wow-forever-podcast-episode-9-get-ready-for-raiding": "2026-12-03T10:00:48.023828-08:00",
+  "https://www.wowhead.com/news=384066/blizzard-confirms-reputation-locked-bosses-in-new-wow-forever-raid": "2026-12-03T23:47:26.766817-08:00",
+  "https://www.wowhead.com/news=384072/wow-forevers-first-legendary-weapon-confirmed-to-be-healer-staff": "2026-12-03T23:47:26.766817-08:00",
+  "https://www.wowhead.com/news=384084/weekly-lockouts-confirmed-for-wow-forever-raids": "2026-12-03T23:47:26.766817-08:00",
+  "https://www.wowhead.com/news=384076/blizzard-clarifies-onyixia-encounter-in-latest-wow-forever-podcast": "2026-12-03T23:47:26.766817-08:00"
  },
  "day": "2026-12-03",
- "posted_today": 1,
+ "posted_today": 3,
  "slots_used": [
-  9
+  9,
+  14,
+  19
  ]
 }
