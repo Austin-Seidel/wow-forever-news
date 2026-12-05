@@ -202,10 +202,11 @@
   "https://www.wowhead.com/news=384092/tier-set-bonuses-updated-for-wow-forevers-first-raid-tier",
   "https://www.wowhead.com/news=384091/eye-for-an-eye-talent-fix-wow-forever-hotfixes-for-december-3rd",
   "https://www.wowhead.com/news=384100/rogues-buffs-and-tank-threat-changes-upcoming-class-tuning-before-wow-forever",
-  "https://www.wowhead.com/news=384099/hunter-nerfed-in-wow-forever-hotfixes"
+  "https://www.wowhead.com/news=384099/hunter-nerfed-in-wow-forever-hotfixes",
+  "https://www.wowhead.com/news=384055/break-into-alcaz-prison-new-dungeon-in-wow-forever",
+  "https://www.wowhead.com/news=384110/hunter-nerfs-and-blackmaw-hold-purge-change-wow-forever-hotfixes-for-december"
  ],
  "first_seen": {
-  "https://www.wowhead.com/news=384055/break-into-alcaz-prison-new-dungeon-in-wow-forever": "2026-12-03T10:00:48.023828-08:00",
   "https://www.wowhead.com/news=384064/wow-forever-podcast-episode-9-get-ready-for-raiding": "2026-12-03T10:00:48.023828-08:00",
   "https://www.wowhead.com/news=384066/blizzard-confirms-reputation-locked-bosses-in-new-wow-forever-raid": "2026-12-03T23:47:26.766817-08:00",
   "https://www.wowhead.com/news=384072/wow-forevers-first-legendary-weapon-confirmed-to-be-healer-staff": "2026-12-03T23:47:26.766817-08:00",
@@ -215,9 +216,10 @@
   "https://www.wowhead.com/news=384097/patch-12-2-ptr-talebound-and-wow-forever-podcast-wow-weekly-recap": "2026-12-04T15:08:11.981943-08:00"
  },
  "day": "2026-12-04",
- "posted_today": 2,
+ "posted_today": 3,
  "slots_used": [
   9,
-  14
+  14,
+  19
  ]
 }
