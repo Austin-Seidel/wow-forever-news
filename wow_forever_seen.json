@@ -211,11 +211,10 @@
   "https://www.wowhead.com/news=384084/weekly-lockouts-confirmed-for-wow-forever-raids",
   "https://www.wowhead.com/news=384076/blizzard-clarifies-onyixia-encounter-in-latest-wow-forever-podcast",
   "https://www.wowhead.com/news=384058/discover-the-shapers-terrace-new-dungeon-in-wow-forever",
-  "https://www.wowhead.com/news=384056/burrow-into-blackmaw-hold-new-dungeon-in-wow-forever"
+  "https://www.wowhead.com/news=384056/burrow-into-blackmaw-hold-new-dungeon-in-wow-forever",
+  "https://www.wowhead.com/news=384097/patch-12-2-ptr-talebound-and-wow-forever-podcast-wow-weekly-recap"
  ],
- "first_seen": {
-  "https://www.wowhead.com/news=384097/patch-12-2-ptr-talebound-and-wow-forever-podcast-wow-weekly-recap": "2026-12-04T15:08:11.981943-08:00"
- },
+ "first_seen": {},
  "day": "2026-12-05",
  "posted_today": 2,
  "slots_used": [
