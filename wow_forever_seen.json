@@ -214,16 +214,19 @@
   "https://www.wowhead.com/news=384056/burrow-into-blackmaw-hold-new-dungeon-in-wow-forever",
   "https://www.wowhead.com/news=384097/patch-12-2-ptr-talebound-and-wow-forever-podcast-wow-weekly-recap",
   "https://www.wowhead.com/news=384132/vendor-price-nerfed-on-some-end-game-dungeon-crafting-materials-in-wow-forever",
-  "https://www.wowhead.com/news=384115/how-consumables-stack-in-wow-forever"
+  "https://www.wowhead.com/news=384115/how-consumables-stack-in-wow-forever",
+  "https://www.wowhead.com/news=384134/off-screen-talents-fixed-class-tuning-now-live-wow-forever-hotfixes-for-december"
  ],
  "first_seen": {
   "https://www.wowhead.com/news=384119/removed-and-hidden-talents-can-be-activated-on-wow-forever-according-to-dave-on": "2026-12-06T17:17:06.273353-08:00",
-  "https://www.wowhead.com/news=384127/watch-the-wow-forever-short-story-the-road-to-eternity-world-of-warcraft": "2026-12-07T15:45:41.373003-08:00"
+  "https://www.wowhead.com/news=384127/watch-the-wow-forever-short-story-the-road-to-eternity-world-of-warcraft": "2026-12-07T15:45:41.373003-08:00",
+  "https://www.wowhead.com/news=384135/blizzard-reveals-new-wow-stats-for-wow-forever-midnight-and-mop-classic": "2026-12-07T20:56:40.602167-08:00"
  },
  "day": "2026-12-07",
- "posted_today": 2,
+ "posted_today": 3,
  "slots_used": [
   9,
-  14
+  14,
+  19
  ]
 }
