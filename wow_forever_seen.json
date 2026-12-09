@@ -221,14 +221,18 @@
   "https://www.wowhead.com/news=384153/buffs-to-pet-health-and-changes-to-writs-wow-forever-hotfixes-for-december-8",
   "https://www.wowhead.com/news=384156/massive-crafting-cost-nerfs-in-wow-forever",
   "https://www.wowhead.com/news=384127/watch-the-wow-forever-short-story-the-road-to-eternity-world-of-warcraft",
-  "https://www.wowhead.com/news=384135/blizzard-reveals-new-wow-stats-for-wow-forever-midnight-and-mop-classic"
+  "https://www.wowhead.com/news=384135/blizzard-reveals-new-wow-stats-for-wow-forever-midnight-and-mop-classic",
+  "https://www.wowhead.com/news=384148/purple-campfire-toy-removed-from-players-wow-forever-launch-celebration-over"
  ],
  "first_seen": {
   "https://www.wowhead.com/news=383962/how-to-earn-tier-0-5-gear-in-wow-forever-gear-up-for-raid": "2026-12-08T12:56:33.204953-08:00",
-  "https://www.wowhead.com/news=384148/purple-campfire-toy-removed-from-players-wow-forever-launch-celebration-over": "2026-12-08T17:47:23.640145-08:00",
-  "https://www.wowhead.com/news=384155/stormshroud-pants-now-available-in-wow-forever": "2026-12-08T21:33:12.227117-08:00"
+  "https://www.wowhead.com/news=384155/stormshroud-pants-now-available-in-wow-forever": "2026-12-08T21:33:12.227117-08:00",
+  "https://www.wowhead.com/news=383183/where-will-the-story-go-next-in-wow-forever": "2026-12-09T11:21:35.035836-08:00",
+  "https://www.wowhead.com/news=384157/players-can-now-skin-mobs-above-level-60-in-wow-forever": "2026-12-09T11:21:35.035836-08:00"
  },
  "day": "2026-12-09",
- "posted_today": 0,
- "slots_used": []
+ "posted_today": 1,
+ "slots_used": [
+  9
+ ]
 }
