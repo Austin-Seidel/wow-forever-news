@@ -229,11 +229,12 @@
   "https://www.wowhead.com/news=384166/world-buffs-apply-in-all-capital-cities-wow-forever-hotfixes-for-december-9th",
   "https://www.wowhead.com/news=384155/stormshroud-pants-now-available-in-wow-forever",
   "https://blizzardwatch.com/2026/12/09/the-first-three-world-of-warcraft-forever-raids-launch-on-december-9-heres-where-to-find-the-entrances/",
-  "https://www.wowhead.com/news=384190/massive-wow-forever-raid-nerfs-to-barrow-deeps-and-hyjal-summit"
+  "https://www.wowhead.com/news=384190/massive-wow-forever-raid-nerfs-to-barrow-deeps-and-hyjal-summit",
+  "https://www.wowhead.com/news=383183/where-will-the-story-go-next-in-wow-forever",
+  "https://www.wowhead.com/news=384157/players-can-now-skin-mobs-above-level-60-in-wow-forever",
+  "https://www.wowhead.com/news=384192/reset-cheese-fixed-on-drakkisath-in-ubrs-wow-forever-hotfixes-for-december-10th"
  ],
  "first_seen": {
-  "https://www.wowhead.com/news=383183/where-will-the-story-go-next-in-wow-forever": "2026-12-09T11:21:35.035836-08:00",
-  "https://www.wowhead.com/news=384157/players-can-now-skin-mobs-above-level-60-in-wow-forever": "2026-12-09T11:21:35.035836-08:00",
   "https://www.wowhead.com/news=384169/new-cloth-healing-pants-grant-double-spell-power-at-night-in-wow-forever": "2026-12-09T22:13:02.686572-08:00",
   "https://www.wowhead.com/news=384171/tier-token-groupings-in-wow-forever": "2026-12-09T22:13:02.686572-08:00",
   "https://www.wowhead.com/news=384170/farm-reputation-with-trash-runs-to-unlock-later-raid-bosses-faster-in-wow": "2026-12-09T22:13:02.686572-08:00",
@@ -246,9 +247,10 @@
   "https://www.wowhead.com/news=384180/over-300-new-items-discovered-from-the-wow-forevers-newest-raids": "2026-12-10T17:55:59.807834-08:00"
  },
  "day": "2026-12-10",
- "posted_today": 2,
+ "posted_today": 3,
  "slots_used": [
   9,
-  14
+  14,
+  19
  ]
 }
