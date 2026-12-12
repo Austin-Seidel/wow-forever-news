@@ -238,18 +238,25 @@
   "https://www.wowhead.com/news=384170/farm-reputation-with-trash-runs-to-unlock-later-raid-bosses-faster-in-wow",
   "https://www.wowhead.com/news=384172/earn-new-rings-from-barrow-deeps-reputation-farming-in-wow-forever",
   "https://www.wowhead.com/news=384174/world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever",
-  "https://www.wowhead.com/news=384196/mage-and-priest-shields-buffed-in-latest-hotfixes"
+  "https://www.wowhead.com/news=384196/mage-and-priest-shields-buffed-in-latest-hotfixes",
+  "https://www.wowhead.com/news=384181/josh-aggrend-greenfield-responds-to-wow-forevers-raid-difficulty",
+  "https://www.wowhead.com/news=384182/wow-forever-podcast-episode-10-design-philosophy",
+  "https://www.wowhead.com/news=384183/holy-paladin-and-restoration-shamans-struggling-in-wow-forever-raids",
+  "https://www.wowhead.com/news=384178/the-dawn-waker-secret-has-been-solved-in-wow-forever-for-now",
+  "https://www.wowhead.com/news=384203/more-changes-to-anara-chillwind-in-hyjal-summit-wow-forever-hotfixes-for",
+  "https://www.wowhead.com/news=384200/adjustments-to-wow-forever-consumables-now-live-duration-increases-and"
  ],
  "first_seen": {
-  "https://www.wowhead.com/news=384181/josh-aggrend-greenfield-responds-to-wow-forevers-raid-difficulty": "2026-12-10T17:55:59.807834-08:00",
-  "https://www.wowhead.com/news=384182/wow-forever-podcast-episode-10-design-philosophy": "2026-12-10T17:55:59.807834-08:00",
-  "https://www.wowhead.com/news=384183/holy-paladin-and-restoration-shamans-struggling-in-wow-forever-raids": "2026-12-10T17:55:59.807834-08:00",
-  "https://www.wowhead.com/news=384178/the-dawn-waker-secret-has-been-solved-in-wow-forever-for-now": "2026-12-10T17:55:59.807834-08:00",
-  "https://www.wowhead.com/news=384180/over-300-new-items-discovered-from-the-wow-forevers-newest-raids": "2026-12-10T17:55:59.807834-08:00"
+  "https://www.wowhead.com/news=384180/over-300-new-items-discovered-from-the-wow-forevers-newest-raids": "2026-12-10T17:55:59.807834-08:00",
+  "https://www.wowhead.com/news=384197/wow-forever-raids-forever-podcast-midnight-season-3-delves-wow-weekly": "2026-12-12T00:09:17.466141-08:00",
+  "https://www.wowhead.com/news=384199/josh-greenfield-announces-significantly-reduction-to-consumable-cost-coming-in": "2026-12-12T00:09:17.466141-08:00",
+  "https://www.wowhead.com/news=384207/holy-paladin-and-restoration-shaman-buffs-coming-next-week-upcoming-wow-forever": "2026-12-12T00:09:17.466141-08:00"
  },
  "day": "2026-12-11",
- "posted_today": 1,
+ "posted_today": 3,
  "slots_used": [
-  9
+  9,
+  14,
+  19
  ]
 }
