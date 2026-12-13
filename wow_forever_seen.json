@@ -247,11 +247,10 @@
   "https://www.wowhead.com/news=384200/adjustments-to-wow-forever-consumables-now-live-duration-increases-and",
   "https://www.wowhead.com/news=384180/over-300-new-items-discovered-from-the-wow-forevers-newest-raids",
   "https://www.wowhead.com/news=384207/holy-paladin-and-restoration-shaman-buffs-coming-next-week-upcoming-wow-forever",
-  "https://www.wowhead.com/news=384199/josh-greenfield-announces-significantly-reduction-to-consumable-cost-coming-in"
+  "https://www.wowhead.com/news=384199/josh-greenfield-announces-significantly-reduction-to-consumable-cost-coming-in",
+  "https://www.wowhead.com/news=384197/wow-forever-raids-forever-podcast-midnight-season-3-delves-wow-weekly"
  ],
- "first_seen": {
-  "https://www.wowhead.com/news=384197/wow-forever-raids-forever-podcast-midnight-season-3-delves-wow-weekly": "2026-12-12T00:09:17.466141-08:00"
- },
+ "first_seen": {},
  "day": "2026-12-12",
  "posted_today": 2,
  "slots_used": [
