@@ -250,13 +250,13 @@
   "https://www.wowhead.com/news=384199/josh-greenfield-announces-significantly-reduction-to-consumable-cost-coming-in",
   "https://www.wowhead.com/news=384197/wow-forever-raids-forever-podcast-midnight-season-3-delves-wow-weekly",
   "https://www.wowhead.com/news=384226/over-350-items-buffed-from-onyxia-barrow-deeps-hyjal-summit-in-wow-forever",
-  "https://www.wowhead.com/news=384223/players-unable-to-log-into-wow-forever-after-patch-update"
+  "https://www.wowhead.com/news=384223/players-unable-to-log-into-wow-forever-after-patch-update",
+  "https://www.wowhead.com/news=384230/patch-wow-forever-hotfixes-december-14-2026"
  ],
- "first_seen": {},
- "day": "2026-12-14",
- "posted_today": 2,
- "slots_used": [
-  9,
-  14
- ]
+ "first_seen": {
+  "https://www.wowhead.com/news=384232/blizzard-buffing-pvp-gear-soon-in-wow-forever": "2026-12-15T04:34:47.806975-08:00"
+ },
+ "day": "2026-12-15",
+ "posted_today": 1,
+ "slots_used": []
 }
