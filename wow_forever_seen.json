@@ -257,7 +257,8 @@
   "https://www.wowhead.com/news=384232/blizzard-buffing-pvp-gear-soon-in-wow-forever",
   "https://www.wowhead.com/news=384264/world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4th",
   "https://www.wowhead.com/news=384248/health-and-damage-nerfs-to-barrow-deeps-and-hyjal-summit-raids-wow-forever",
-  "https://www.wowhead.com/news=384243/the-wild-king-nerfed-barrow-deeps-and-hyjal-summit-raid-nerfs-in-wow-forever"
+  "https://www.wowhead.com/news=384243/the-wild-king-nerfed-barrow-deeps-and-hyjal-summit-raid-nerfs-in-wow-forever",
+  "https://www.wowhead.com/news=384263/earn-12-legacy-points-from-upcoming-hardcore-legacy-achievements-in-wow-forever"
  ],
  "first_seen": {
   "https://www.wowhead.com/news=384237/weekly-gold-quest-returns-to-blackmaw-hold-sunken-temple-and-shapers-terrace-in": "2026-12-15T08:52:46.601296-08:00",
@@ -265,11 +266,14 @@
   "https://www.wowhead.com/news=384247/hidden-ninth-boss-discovered-in-barrow-deeps-raid-wow-forever": "2026-12-15T23:40:14.023184-08:00",
   "https://www.wowhead.com/news=384256/blizzard-acknowledges-consumble-issue-with-wow-forever-raids-almost-every": "2026-12-15T23:40:14.023184-08:00",
   "https://blizzardwatch.com/2026/12/16/what-level-have-you-reached-in-world-of-warcraft-forever/": "2026-12-16T10:51:20.696750-08:00",
-  "https://www.wowhead.com/news=384263/earn-12-legacy-points-from-upcoming-hardcore-legacy-achievements-in-wow-forever": "2026-12-16T10:51:20.696750-08:00"
+  "https://www.wowhead.com/news=384267/new-22-slot-bag-available-in-wow-forever": "2026-12-16T14:59:38.126013-08:00",
+  "https://www.wowhead.com/news=384268/hardcore-wow-forever-now-available-for-ptr-testing-patch-1-60-2-development": "2026-12-16T14:59:38.126013-08:00",
+  "https://www.wowhead.com/news=384265/all-new-items-discovered-in-wow-forever-yesterday-barrow-deeps-final-bosses": "2026-12-16T14:59:38.126013-08:00"
  },
  "day": "2026-12-16",
- "posted_today": 2,
+ "posted_today": 3,
  "slots_used": [
-  9
+  9,
+  14
  ]
 }
