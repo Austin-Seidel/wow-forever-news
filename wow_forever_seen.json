@@ -252,13 +252,21 @@
   "https://www.wowhead.com/news=384226/over-350-items-buffed-from-onyxia-barrow-deeps-hyjal-summit-in-wow-forever",
   "https://www.wowhead.com/news=384223/players-unable-to-log-into-wow-forever-after-patch-update",
   "https://www.wowhead.com/news=384230/patch-wow-forever-hotfixes-december-14-2026",
-  "https://blizzardwatch.com/2026/12/15/its-a-super-short-maintenance-day-for-all-world-of-warcraft-realms/"
+  "https://blizzardwatch.com/2026/12/15/its-a-super-short-maintenance-day-for-all-world-of-warcraft-realms/",
+  "https://www.wowhead.com/news=384255/over-250-more-items-buffed-in-wow-forever-hotfixes-pvp-gear-tier-gear-and-barrow"
  ],
  "first_seen": {
   "https://www.wowhead.com/news=384232/blizzard-buffing-pvp-gear-soon-in-wow-forever": "2026-12-15T04:34:47.806975-08:00",
-  "https://www.wowhead.com/news=384237/weekly-gold-quest-returns-to-blackmaw-hold-sunken-temple-and-shapers-terrace-in": "2026-12-15T08:52:46.601296-08:00"
+  "https://www.wowhead.com/news=384237/weekly-gold-quest-returns-to-blackmaw-hold-sunken-temple-and-shapers-terrace-in": "2026-12-15T08:52:46.601296-08:00",
+  "https://www.wowhead.com/news=384243/the-wild-king-nerfed-barrow-deeps-and-hyjal-summit-raid-nerfs-in-wow-forever": "2026-12-15T23:40:14.023184-08:00",
+  "https://www.wowhead.com/news=384244/ice-bear-claims-world-first-22-22-raid-tier-completion-in-wow-forever": "2026-12-15T23:40:14.023184-08:00",
+  "https://www.wowhead.com/news=384247/hidden-ninth-boss-discovered-in-barrow-deeps-raid-wow-forever": "2026-12-15T23:40:14.023184-08:00",
+  "https://www.wowhead.com/news=384248/health-and-damage-nerfs-to-barrow-deeps-and-hyjal-summit-raids-wow-forever": "2026-12-15T23:40:14.023184-08:00",
+  "https://www.wowhead.com/news=384256/blizzard-acknowledges-consumble-issue-with-wow-forever-raids-almost-every": "2026-12-15T23:40:14.023184-08:00"
  },
  "day": "2026-12-15",
- "posted_today": 2,
- "slots_used": []
+ "posted_today": 3,
+ "slots_used": [
+  9
+ ]
 }
