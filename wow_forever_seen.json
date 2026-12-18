@@ -269,19 +269,22 @@
   "https://blizzardwatch.com/2026/12/16/what-level-have-you-reached-in-world-of-warcraft-forever/",
   "https://www.wowhead.com/news=384267/new-22-slot-bag-available-in-wow-forever",
   "https://www.wowhead.com/news=384265/all-new-items-discovered-in-wow-forever-yesterday-barrow-deeps-final-bosses",
-  "https://www.wowhead.com/news=384299/wow-forever-hardcore-ruleset-midnight-season-2-wrap-up-eclipse-update-wow-weekly"
+  "https://www.wowhead.com/news=384299/wow-forever-hardcore-ruleset-midnight-season-2-wrap-up-eclipse-update-wow-weekly",
+  "https://www.wowhead.com/news=384227/should-wow-forever-introduce-raid-consumable-vendors"
  ],
  "first_seen": {
   "https://www.wowhead.com/news=384281/blizzard-releases-new-video-highlighting-professions-and-campfire-features-in": "2026-12-17T10:42:51.420168-08:00",
-  "https://www.wowhead.com/news=384227/should-wow-forever-introduce-raid-consumable-vendors": "2026-12-17T14:33:56.441551-08:00",
   "https://www.wowhead.com/news=384289/massive-buffs-to-herbalism-in-wow-forever-black-lotus-from-random-flowers": "2026-12-17T17:43:05.501679-08:00",
   "https://www.wowhead.com/news=384294/elder-minderel-in-hyjal-summit-didnt-get-nerfed-after-all": "2026-12-18T10:48:51.691215-08:00",
   "https://www.wowhead.com/news=384302/campfire-buffs-no-longer-lost-when-receiving-similar-buff": "2026-12-18T10:48:51.691215-08:00",
-  "https://www.wowhead.com/news=384304/auction-house-disabled-in-wow-forever": "2026-12-18T12:27:50.687173-08:00"
+  "https://www.wowhead.com/news=384304/auction-house-disabled-in-wow-forever": "2026-12-18T12:27:50.687173-08:00",
+  "https://www.wowhead.com/news=384301/another-secret-quest-chain-discovered-in-wow-forever": "2026-12-18T14:29:24.053830-08:00",
+  "https://www.wowhead.com/news=384295/latest-items-discovered-in-wow-forever-more-barrow-deeps-raid-drops": "2026-12-18T14:29:24.053830-08:00"
  },
  "day": "2026-12-18",
- "posted_today": 1,
+ "posted_today": 2,
  "slots_used": [
-  9
+  9,
+  14
  ]
 }
