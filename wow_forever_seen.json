@@ -275,18 +275,19 @@
   "https://www.wowhead.com/news=384307/paladin-and-warlock-apprentice-riding-fixed-in-todays-wow-forever-hotfixes",
   "https://www.wowhead.com/news=384289/massive-buffs-to-herbalism-in-wow-forever-black-lotus-from-random-flowers",
   "https://www.wowhead.com/news=384295/latest-items-discovered-in-wow-forever-more-barrow-deeps-raid-drops",
-  "https://www.wowhead.com/news=384302/campfire-buffs-no-longer-lost-when-receiving-similar-buff"
+  "https://www.wowhead.com/news=384302/campfire-buffs-no-longer-lost-when-receiving-similar-buff",
+  "https://www.wowhead.com/news=384294/elder-minderel-in-hyjal-summit-didnt-get-nerfed-after-all",
+  "https://www.wowhead.com/news=384304/auction-house-disabled-in-wow-forever",
+  "https://www.wowhead.com/news=384306/magnitude-and-frequency-of-recent-changes-will-not-be-the-norm-a-message-from"
  ],
  "first_seen": {
-  "https://www.wowhead.com/news=384294/elder-minderel-in-hyjal-summit-didnt-get-nerfed-after-all": "2026-12-18T10:48:51.691215-08:00",
-  "https://www.wowhead.com/news=384304/auction-house-disabled-in-wow-forever": "2026-12-18T12:27:50.687173-08:00",
-  "https://www.wowhead.com/news=384301/another-secret-quest-chain-discovered-in-wow-forever": "2026-12-18T14:29:24.053830-08:00",
-  "https://www.wowhead.com/news=384306/magnitude-and-frequency-of-recent-changes-will-not-be-the-norm-a-message-from": "2026-12-18T17:37:02.559470-08:00"
+  "https://www.wowhead.com/news=384301/another-secret-quest-chain-discovered-in-wow-forever": "2026-12-18T14:29:24.053830-08:00"
  },
  "day": "2026-12-19",
- "posted_today": 2,
+ "posted_today": 3,
  "slots_used": [
   9,
-  14
+  14,
+  19
  ]
 }
