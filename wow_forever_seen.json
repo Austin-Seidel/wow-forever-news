@@ -278,16 +278,11 @@
   "https://www.wowhead.com/news=384302/campfire-buffs-no-longer-lost-when-receiving-similar-buff",
   "https://www.wowhead.com/news=384294/elder-minderel-in-hyjal-summit-didnt-get-nerfed-after-all",
   "https://www.wowhead.com/news=384304/auction-house-disabled-in-wow-forever",
-  "https://www.wowhead.com/news=384306/magnitude-and-frequency-of-recent-changes-will-not-be-the-norm-a-message-from"
+  "https://www.wowhead.com/news=384306/magnitude-and-frequency-of-recent-changes-will-not-be-the-norm-a-message-from",
+  "https://www.wowhead.com/news=384301/another-secret-quest-chain-discovered-in-wow-forever"
  ],
- "first_seen": {
-  "https://www.wowhead.com/news=384301/another-secret-quest-chain-discovered-in-wow-forever": "2026-12-18T14:29:24.053830-08:00"
- },
- "day": "2026-12-19",
- "posted_today": 3,
- "slots_used": [
-  9,
-  14,
-  19
- ]
+ "first_seen": {},
+ "day": "2026-12-20",
+ "posted_today": 0,
+ "slots_used": []
 }
