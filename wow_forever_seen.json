@@ -283,15 +283,17 @@
   "https://www.wowhead.com/news=384297/everything-about-tier-1-tokens-in-wow-forever-boss-drops-and-required-dungeons",
   "https://www.wowhead.com/news=384317/mage-buffs-coming-tomorrow-with-weekly-reset",
   "https://www.wowhead.com/news=384321/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever",
-  "https://blizzardwatch.com/2026/12/22/a-brief-holiday-maintenance-day-for-world-of-warcraft/"
+  "https://blizzardwatch.com/2026/12/22/a-brief-holiday-maintenance-day-for-world-of-warcraft/",
+  "https://www.wowhead.com/news=384328/arcanum-of-rapidity-enchant-buffed-for-casters-in-wow-forever-hotfix"
  ],
  "first_seen": {
   "https://www.wowhead.com/news=384318/eighth-boss-of-barrow-deeps-nerfed-in-wow-forever": "2026-12-21T14:56:35.912039-08:00",
   "https://www.wowhead.com/news=384296/rare-mount-drop-from-hyjal-summit-renamed-in-wow-forever": "2026-12-22T11:10:01.492736-08:00",
-  "https://www.wowhead.com/news=384325/complete-stratholme-and-scholomance-for-this-weeks-gold-quest-in-wow-forever": "2026-12-22T11:10:01.492736-08:00"
+  "https://www.wowhead.com/news=384325/complete-stratholme-and-scholomance-for-this-weeks-gold-quest-in-wow-forever": "2026-12-22T11:10:01.492736-08:00",
+  "https://www.wowhead.com/news=384329/nerfs-to-dragonbreath-chili-and-oil-consumables-in-wow-forever": "2026-12-22T13:23:56.113269-08:00"
  },
  "day": "2026-12-22",
- "posted_today": 1,
+ "posted_today": 2,
  "slots_used": [
   9
  ]
