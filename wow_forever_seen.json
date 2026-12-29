@@ -288,12 +288,13 @@
   "https://www.wowhead.com/news=384329/nerfs-to-dragonbreath-chili-and-oil-consumables-in-wow-forever",
   "https://www.wowhead.com/news=384318/eighth-boss-of-barrow-deeps-nerfed-in-wow-forever",
   "https://www.wowhead.com/news=384296/rare-mount-drop-from-hyjal-summit-renamed-in-wow-forever",
-  "https://www.wowhead.com/news=384325/complete-stratholme-and-scholomance-for-this-weeks-gold-quest-in-wow-forever"
+  "https://www.wowhead.com/news=384325/complete-stratholme-and-scholomance-for-this-weeks-gold-quest-in-wow-forever",
+  "https://blizzardwatch.com/2026/12/29/another-short-holiday-maintenance-for-world-of-warcraft/"
  ],
- "first_seen": {
-  "https://blizzardwatch.com/2026/12/29/another-short-holiday-maintenance-for-world-of-warcraft/": "2026-12-29T07:59:17.478968-08:00"
- },
+ "first_seen": {},
  "day": "2026-12-29",
- "posted_today": 0,
- "slots_used": []
+ "posted_today": 1,
+ "slots_used": [
+  9
+ ]
 }
