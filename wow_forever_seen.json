@@ -290,8 +290,10 @@
   "https://www.wowhead.com/news=384296/rare-mount-drop-from-hyjal-summit-renamed-in-wow-forever",
   "https://www.wowhead.com/news=384325/complete-stratholme-and-scholomance-for-this-weeks-gold-quest-in-wow-forever"
  ],
- "first_seen": {},
- "day": "2026-12-28",
+ "first_seen": {
+  "https://blizzardwatch.com/2026/12/29/another-short-holiday-maintenance-for-world-of-warcraft/": "2026-12-29T07:59:17.478968-08:00"
+ },
+ "day": "2026-12-29",
  "posted_today": 0,
  "slots_used": []
 }
